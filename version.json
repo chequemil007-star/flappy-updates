@@ -1,7 +1,8 @@
 {
-    "version":  1,
-    "url":  "",
-    "sha256":  "",
+    "version":  2,
+    "url":  "https://github.com/chequemil007-star/flappy-updates/releases/download/v2/parche.pck",
+    "bytes":  52476,
+    "sha256":  "5197ad6ef47e297244fcc6336ea371edf727a90131850ead34798806c48ccb7b",
     "minimo_apk":  1,
     "url_apk":  ""
 }
