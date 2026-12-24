@@ -1,8 +1,8 @@
 {
-    "version":  4,
-    "url":  "https://github.com/chequemil007-star/flappy-updates/releases/download/v4/parche.pck",
-    "bytes":  53540,
-    "sha256":  "53061e0e254d7409e366a50b0835b104465aec899dec41b74b39f06ba1662fc1",
+    "version":  5,
+    "url":  "https://github.com/chequemil007-star/flappy-updates/releases/download/v5/parche.pck",
+    "bytes":  163956,
+    "sha256":  "d91040fb468568358b95f6c9b9f0aff540fc1e69a33cdb2bcf6683620aad272b",
     "minimo_apk":  1,
     "url_apk":  ""
 }
